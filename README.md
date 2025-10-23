@@ -91,7 +91,7 @@ Transportation Assistance
 
 Each service card includes title, short description, and image (editable in Admin)
 
-📞 Contact Page
+Contact Page
 
 Title: “Get in Touch”
 
@@ -124,7 +124,7 @@ Home | About | Services | Contact | Settings
 
 Include “Logout” button
 
-⚙️ Technical Requirements
+ Technical Requirements
 
 Routing: React Router v6+
 
